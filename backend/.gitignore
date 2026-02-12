@@ -1,0 +1,10 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+/help.html
+/.project
+/.classpath
+/.settings/
+/.factorypath
+*.log
+*.txt
+.DS_Store
